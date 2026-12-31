@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node and Java
+node_modules/
+dist/
+target/
+
+# Data, models and experiment logs (too large for Git)
+data/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.gguf
+mlruns/
+
+# System
+.DS_Store
+Thumbs.db
