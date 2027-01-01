@@ -11,7 +11,7 @@ The challenge starts with a linear regression written from scratch and ends with
 - **Each day builds on earlier ones.** The attention from Day 19 goes into the GPT on Day 20, and the flight delay model from Day 3 comes back on Days 9 and 41.
 - **Results are measured.** Every model is compared with a simple baseline, and the numbers are reported even when they are disappointing.
 
-**Progress: 0 / 42**
+**Progress: 1 / 42**
 
 ## Projects
 
@@ -21,7 +21,7 @@ Making good predictions from tables and text, and knowing when not to trust them
 
 | Day | Project | What it does | Status |
 | :-: | :- | :- | :-: |
-| 1 | [Cab Fare Estimator](./day-01-cab-fare-estimator) | Predicts a taxi fare with linear regression built from scratch | Planned |
+| 1 | [Cab Fare Estimator](./day-01-cab-fare-estimator) | Predicts a taxi fare with linear regression built from scratch | Done |
 | 2 | [Scam SMS Filter That Never Blocks an OTP](./day-02-scam-sms-filter) | Catches scam texts while letting real OTPs through | Planned |
 | 3 | [Flight Delay Predictor](./day-03-flight-delay-predictor) | Predicts delays using only what is known before take-off | Planned |
 | 4 | [Why Was This Loan Refused?](./day-04-loan-refusal-explainer) | Explains each credit decision and checks it for unfairness | Planned |

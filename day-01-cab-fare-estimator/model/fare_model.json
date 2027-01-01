@@ -1,0 +1,38 @@
+{
+  "predicts": "meter fare in dollars, standard city rate",
+  "trained_on": "yellow_tripdata_2026-06.parquet",
+  "average_miss": 2.842607640776111,
+  "starting_amount": 17.060282500609627,
+  "inputs": [
+    {
+      "name": "distance_miles",
+      "average": 2.622279830521086,
+      "spread": 2.9948929393071295,
+      "weight": 11.892696549636067
+    },
+    {
+      "name": "passengers",
+      "average": 1.2468657123566338,
+      "spread": 0.6356406744127302,
+      "weight": 0.20704630603098131
+    },
+    {
+      "name": "hour_sine",
+      "average": -0.31956810427259863,
+      "spread": 0.6280260678374229,
+      "weight": -0.6046763699658327
+    },
+    {
+      "name": "hour_cosine",
+      "average": -0.16147316467182407,
+      "spread": 0.690931184666684,
+      "weight": -1.0910742351156637
+    },
+    {
+      "name": "weekend",
+      "average": 0.239102862493247,
+      "spread": 0.42653567687225735,
+      "weight": -0.3357520531802941
+    }
+  ]
+}
